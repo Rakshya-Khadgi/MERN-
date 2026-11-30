@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box in CSS</title>
+
+    <style>
+        .container {
+            border: 2px solid black;
+            height: 150vh;
+            padding: 10px;
+            display: flex;
+            gap: 10px;
+            /* Justify-content/align-items  -> where to put the content(start,center,end) */
+            /* for horizontal */
+            justify-content: space-between;
+            /* For vertical */
+            /* align-items: center; */
+            /* ekai line ma na nateko content lai tala sarney */
+            flex-wrap: wrap;
+            /* align-content: flex-start; */
+            /* By default -> row     */
+            /* flex-direction: column; */
+            /* justify-content: center; */
+            /* align-items: center; */
+        }
+        
+        .box {
+            background-color: red;
+            height: 100px;
+            border: 2px solid black;
+            width: 100px;
+            color: white;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+
+    </div>
+</body>
+
+</html>

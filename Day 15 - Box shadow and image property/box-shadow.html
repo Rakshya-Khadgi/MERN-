@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box shadow in CSS</title>
+
+    <style>
+        /* 
+0px,0px,0px,0px,black
+box-shadow:first, second,third,fourth,fifth
+
+first -> X-axis    (example: 20px from x-axis)
+second -> Y-axis     (example: 20px from y-axis)
+third ->  blurness    (example:10px  blur)
+fourth -> spread      (example: 5px spread the color
+fifth -> shadow-color    (example: red color)
+inset  -> form shadow from inside the box
+
+
+
+Multiple selection in single line  -> ctrl +alt + down arrow
+
+Multiple section anywhere  -> hold aly and click in desired location
+ */
+        
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: orchid;
+            /* box-shadow: 20px 10px 25px -2px #cc7d7d inset; */
+            box-shadow: 20px 10px 25px -2px #cc7d7d;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+</body>
+
+</html>

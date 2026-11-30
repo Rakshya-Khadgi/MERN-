@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Logo</title>
+    <style>
+        /* CSS for navbar example 1 */
+        
+        .container {
+            border: 2px solid black;
+            height: 10vh;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 10px;
+            padding: 0 15px;
+        }
+        
+        .nav {
+            display: flex;
+            gap: 10px;
+            color: rgb(15, 14, 14);
+            margin-right: 10px;
+        }
+        
+        .img {
+            border-Radius: 50%;
+        }
+        /* style for example 2 */
+        /* nav {
+            border: 2px black solid;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0px 15px;
+            border-radius: 15px;
+        }
+        
+        ul {
+            display: flex;
+            gap: 10px;
+        }
+        
+        li {
+            list-style-type: none;
+        } */
+        
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        nav {
+            border: 3px solid rgb(116, 116, 149);
+            display: flex;
+            padding: 0px 15px;
+            border-radius: 15px;
+            flex-direction: column;
+            width: 90px;
+            height: 320px;
+            justify-content: space-between;
+            align-items: start;
+            background-color: rgb(224, 221, 221);
+            box-shadow: 20px 5px 25px -2px #d6d3d3;
+            margin: 50px;
+        }
+        
+        li {
+            list-style-type: none;
+            padding: 5px;
+        }
+        
+        button {
+            border: none;
+            width: 200px;
+            height: 40px;
+            border-radius: 20px;
+            background-color: rgb(239, 164, 25);
+            color: white;
+            font-weight: bolder;
+            align-items: center;
+            margin: 15px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar example 1 -->
+    <h3>Navbar 1</h3>
+
+    <div class="container">
+        <div><img src="/Day 1/logo.jpeg" alt="" height="40"></div>
+        <div class="nav">
+            <p>home</p>
+            <p>about</p>
+            <p>contact</p>
+        </div>
+    </div>
+
+    <br><br>
+    <h3>Navbar 2</h3>
+    <!-- example 2 -->
+    <!-- <nav>
+
+        <div class="logo">
+            logo
+
+        </div>
+
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav> -->
+
+    <br><br>
+    <!-- example 3 (Sidebar) -->
+    <nav>
+        <div class="sidebar">
+            <p>CodingLab</p>
+        </div>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Projects</li>
+            <li>Notifications</li>
+            <li>Analytics</li>
+            <li>Likes</li>
+            <li>Wallets</li>
+            <li>Messages</li>
+        </ul>
+
+        <div class="logout">
+            <ul>
+                <li>logout</li>
+                <li>Settings</li>
+            </ul>
+        </div>
+
+
+    </nav>
+
+
+    <button>Proceed to Checkout</button>
+</body>
+
+</html>

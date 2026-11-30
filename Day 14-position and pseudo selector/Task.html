@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task</title>
     <style>
+        /* absolute ->parent ko oripari */
         /* .container {
             height: 70vh;
             border: 2px solid black;
@@ -28,16 +29,95 @@
             left: 50px;
         } */
         
-        p {
+        * {
+            box-sizing: border-box;
+        }
+        
+        h5 {
             position: absolute;
-            top: 0;
+            top: 5px;
             left: 10px;
-            background-color: khaki;
-            border-radius: 7px;
+            background-color: rgb(220, 218, 205);
+            border-radius: 15px;
+            padding: 10px;
+        }
+        
+        .container {
+            width: 500px;
+            height: 1000px;
+            margin: 20px auto;
+            border: 2px solid black;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        
+        .card {
+            height: 430px;
+            padding: 15px;
+            position: relative;
         }
         
         .image {
             position: relative;
+        }
+        
+        .image img {
+            width: 100%;
+            height: 100%;
+        }
+        
+        h6 {
+            color: #745353;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        h3,
+        h2 {
+            color: #172b48;
+            font-family: Georgia;
+        }
+        
+        .card p {
+            color: #585353;
+            line-height: 1.5;
+        }
+        
+        li {
+            color: #436eae;
+            margin: 12px 0;
+            list-style: none;
+        }
+        
+        .price h2 {
+            margin: 5px 0;
+        }
+        
+        .price {
+            position: absolute;
+            left: 15px;
+            bottom: 15px;
+        }
+        
+        .buttons {
+            position: absolute;
+            right: 15px;
+            bottom: 40px;
+        }
+        
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 25px;
+            color: white;
+        }
+        
+        .whatsapp {
+            background: green;
+        }
+        
+        .view {
+            background: #ad531c;
         }
     </style>
 </head>
@@ -53,12 +133,38 @@
 
 
     <h1>Example 2</h1>
+    <div class="container">
+        <div class="image">
+            <div class="class class1"><img src="/items.jpg" alt="">
+                <h5>Sample Items</h5>
+            </div>
+            <div class="card">
+                <h6>📍Pokhara</h6>
+                <h6>🕔3Nights/4Days
+                </h6>
+                <h3>Pokhara lakeside Getaway</h3>
+                <p>Sunrise over the annapurnas,boating on phewa lake and optional paragliding.
+                </p>
+                <ul>
+                    <li>✓ Sarangkot sunrise</li>
+                    <li>✓ Phewa Lake boating</li>
+                </ul>
+                <br>
+                <div class="price">
+                    <p>Starting from</p>
+                    <h2>Rs. 18,000</h2>
+                    <p>Demo price for illustration only —<br> not a confirmed offer</p>
+                </div>
 
-    <div class="image">
-        <div class="class class1"><img src="/items.jpg" alt="">
-            <p>Sample Items</p>
+                <div class="buttons">
+                    <button class="whatsapp">☎</button>
+                    <button class="view">View</button>
+                </div>
+
+
+
+            </div>
         </div>
-
     </div>
 
 </body>

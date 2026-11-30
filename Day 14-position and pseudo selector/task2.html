@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding 0;
+        }
+        
+        .box {
+            height: 400vh;
+            background-color: orange;
+            /* margin: 40px; */
+        }
+        
+        .nav {
+            height: 50px;
+            background-color: red;
+            position: fixed;
+            /* top: 0px;
+            left: 0px;
+            right: 0px;
+            bottom: 0px; */
+            /* instead of writing top botton right and left */
+            inset: 0;
+            z-index: 4;
+        }
+        /* z-index , which layer to keep in first(bydefault value 1) */
+        /* jun ko value badi hunxa tei aagadi dekhinxaa.. */
+        
+        .whatsapp-circle {
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: green;
+            position: relative;
+            z-index: 5;
+            /* top: 1000px;
+            left: 2000px; */
+        }
+        
+        .sticky {
+            height: 50px;
+            background-color: black;
+            color: white;
+            /* it remains fixed after certain px */
+            position: sticky;
+            /* Top bata 40px tala stick hunxaa */
+            top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <div class="nav">
+        </div>
+        <div class="whatsapp-circle"></div>
+
+
+
+
+        <div class="sticky">
+            I am sticky div
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
