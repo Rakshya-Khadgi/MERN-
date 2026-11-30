@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Example</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html>
+
+    <head>
+        <title>Order Summary</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            body {
+                background-color: #f7f8fa;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            
+            .container {
+                width: 500px;
+                height: 400px;
+                padding: 40px 36px;
+                background-color: white;
+                border-radius: 25px;
+                box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.15);
+            }
+            
+            .container h2 {
+                font-size: 25px;
+                color: #172033;
+                margin-bottom: 42px;
+            }
+            
+            .row {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 30px;
+                font-size: 15px;
+            }
+            
+            .row span {
+                color: #585050;
+            }
+            
+            .row b {
+                color: #02050a;
+            }
+            
+            .total {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 55px;
+                margin-bottom: 42px;
+            }
+            
+            .total h3 {
+                font-size: 20px;
+            }
+            
+            .total h2 {
+                color: #ff6900;
+                margin: 0;
+                font-size: 20px;
+            }
+            
+            button {
+                width: 350px;
+                height: 40px;
+                border: none;
+                border-radius: 50px;
+                background-color: #ff6900;
+                color: white;
+                font-size: 15px;
+                font-weight: bold;
+                cursor: pointer;
+                margin-left: 35px;
+            }
+            
+            p {
+                text-align: center;
+                margin-top: 28px;
+                color: #707783;
+                font-size: 15px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <h2>Order Summary</h2>
+
+            <div class="row">
+                <span>Subtotal</span>
+                <b>Rs. 2400</b>
+            </div>
+
+            <div class="row">
+                <span>Delivery Fee</span>
+                <b>Rs. 100</b>
+            </div>
+
+            <div class="total">
+                <h3>Total</h3>
+                <h2>Rs. 2500</h2>
+            </div>
+
+            <button>Proceed to Checkout</button>
+
+            <p>← Continue Shopping</p>
+
+        </div>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
