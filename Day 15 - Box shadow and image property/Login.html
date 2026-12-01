@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+        
+        body {
+            background-color: rgb(153, 153, 199);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            border: 5px solid rgb(92, 86, 86);
+            border-radius: 5px;
+        }
+        
+        .style {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+        
+        .container {
+            width: 30%;
+            height: 320px;
+            padding: 45px;
+            color: white;
+            background-color: #8a84a0;
+            border-radius: 25px;
+            margin: 30px;
+            box-shadow: 20px 10px 25px -2px #6d6273;
+        }
+        
+        .icon {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        button {
+            border-radius: 5px;
+            width: 100%;
+            border: none;
+            color: white;
+            background-color: rgb(120, 103, 126);
+            font-weight: bolder;
+            height: 30px;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+        
+        a {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: rgb(53, 53, 89);
+        }
+        
+        input {
+            border: 2px solid rgb(100, 100, 110);
+            height: 18px;
+            border-radius: 5px;
+            padding: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle preview-icon">
+                <path
+                    d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+            </svg>
+
+            <h1>Create Account</h1>
+            <p class="subtitle">Signup for a new account</p>
+        </div>
+
+
+        <form>
+            <div class="name style">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe">
+            </div>
+
+
+            <div class="email style">
+                <label>Email</label>
+                <input type="email" placeholder="johndoe@gmail.com">
+            </div>
+
+
+            <div class="pass style">
+                <label>Password</label>
+                <input type="password" placeholder="Enter Your Password">
+            </div>
+
+            <button>Create Account</button>
+        </form>
+
+        <p>
+            <a href="/Sample.png">Already have an account?Login</a>
+        </p>
+    </div>
+</body>
+
+</html>
