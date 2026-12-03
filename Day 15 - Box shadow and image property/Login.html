@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
+    <title>Login Form</title>
+
     <style>
         * {
             margin: 0;
@@ -22,15 +23,9 @@
             border-radius: 5px;
         }
         
-        .style {
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 15px;
-        }
-        
         .container {
             width: 30%;
-            height: 320px;
+            height: 300px;
             padding: 45px;
             color: white;
             background-color: #8a84a0;
@@ -39,7 +34,13 @@
             box-shadow: 20px 10px 25px -2px #6d6273;
         }
         
-        .icon {
+        .hello {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+        
+        .heading {
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -49,13 +50,13 @@
         
         button {
             border-radius: 5px;
-            width: 100%;
+            width: 97%;
             border: none;
             color: white;
             background-color: rgb(120, 103, 126);
             font-weight: bolder;
             height: 30px;
-            margin-bottom: 15px;
+            margin-bottom: 20px;
             cursor: pointer;
         }
         
@@ -71,47 +72,51 @@
             border: 2px solid rgb(100, 100, 110);
             height: 18px;
             border-radius: 5px;
-            padding: 3px;
+            padding: 3px 3px 3px 25px;
+            width: 280px;
+        }
+        
+        form svg {
+            position: absolute;
+            top: 26px;
+            left: 5px;
+            color: rgb(181, 115, 190);
+        }
+        
+        form div {
+            position: relative;
         }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <div class="icon">
+        <div class="heading">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle preview-icon">
                 <path
                     d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
             </svg>
 
-            <h1>Create Account</h1>
-            <p class="subtitle">Signup for a new account</p>
+            <h1>Welcome Back</h1>
+            <p>Login to access your account</p>
         </div>
 
-
         <form>
-            <div class="name style">
-                <label>Full Name</label>
-                <input type="text" placeholder="John Doe">
+            <div class="email hello">
+                <label for="email">Email</label>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail preview-icon"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+                <input type="email" placeholder="Enter Your Email..">
             </div>
 
-
-            <div class="email style">
-                <label>Email</label>
-                <input type="email" placeholder="johndoe@gmail.com">
+            <div class="pass hello">
+                <label for="password">Password</label>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-key-round preview-icon"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+                <input type="password" placeholder="Enter your password..">
             </div>
-
-
-            <div class="pass style">
-                <label>Password</label>
-                <input type="password" placeholder="Enter Your Password">
-            </div>
-
-            <button>Create Account</button>
+            <button>Sign in</button>
         </form>
-
         <p>
-            <a href="/Sample.png">Already have an account?Login</a>
+            <a href="/Day 15 - Box shadow and image property/register.html">Don't have an account?Sign up</a>
         </p>
     </div>
 </body>
