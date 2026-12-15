@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design in CSS</title>
+
+    <style>
+        .box {
+            background-color: rgb(41, 177, 214);
+            height: 100px;
+            width: 300px;
+        }
+        
+        .container {
+            height: 100vh;
+            background-color: red;
+            display: flex;
+            gap: 10px;
+        }
+        /* media query */
+        /* 500px ->mobile view
+800px -> tablet view
+1000px -> desktop view
+*/
+        
+        @media(max-width:500px) {
+            .container {
+                background-color: green;
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+
+    <!-- Responsive Design ->  adjustment of website according to the screen size -->
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+
+        <div class="box"></div>
+
+    </div>
+</body>
+
+</html>
+
+</html>
