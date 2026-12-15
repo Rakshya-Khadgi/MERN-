@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition-Sidebar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        .sidebar {
+            background-color: rgb(165, 194, 185);
+            height: 100vh;
+            width: 150px;
+            padding: 10px;
+            transform: translateX(-200px);
+            transition: all 1s ease-out;
+        }
+        
+        li {
+            list-style-type: none;
+            margin-top: 5px;
+        }
+        
+        #cross {
+            color: rgb(129, 85, 18);
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+        
+        #checkbox {
+            display: none;
+        }
+        
+        #checkbox:checked~.sidebar {
+            transform: translateX(0px);
+        }
+        
+        #checkbox:checked~label {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <input type="checkbox" id="checkbox">
+
+        <!-- hamburger icon -->
+        <label for="checkbox"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-list preview-icon"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></svg></label>
+
+        <div class="sidebar">
+            <ul>
+
+                <!-- input ko id ra label ko value same hunu parxaa -->
+                <label for="checkbox">                <li id="cross">X</li>
+</label>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
+
+
+<!-- 1.   make the checkbox clickable while hamburger is clicked
+
+2. If checkbox is clicked then show the sidebar 
+
+
+3.Click the X to close the sidebar -->
