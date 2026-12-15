@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object fit in CSS</title>
+
+    <style>
+        /* .image {
+            border: 2px solid black;
+        } */
+        
+        img {
+            object-fit: cover;
+            height: 250px;
+            width: 200px;
+            border: 2px solid rgb(214, 21, 21);
+            object-position: top left;
+            /* top side ko left part dekhina paryo vanii */
+        }
+    </style>
+</head>
+<!-- contain  -> original height/width maintain garcaa
+
+cover -> fully cover garca tara zoom vayera aauxaa
+ -->
+
+<body>
+
+    <div class="image"> <img src="/nature.jpg" alt="">
+    </div>
+</body>
+
+</html>

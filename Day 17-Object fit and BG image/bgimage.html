@@ -1,0 +1,143 @@
+<!-- Example 1 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Image</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            height: 100vh;
+            width: 100vw;
+            border: 2px solid black;
+            background-image: url('/bgimage.webp');
+            color: white;
+            /* if image is small */
+            /* background-repeat: no-repeat;
+            background-size: cover;
+background-position:center center */
+            position: absolute;
+        }
+        
+        h1 {
+            font-size: 40px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 130px;
+        }
+        
+        p {
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 130px;
+        }
+        
+        .hello {
+            font-size: 20px;
+            font-weight: lighter;
+            font-size: medium;
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 130px;
+        }
+        
+        .email-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            width: 90%;
+            margin: 25px auto;
+            position: relative;
+            bottom: -120px;
+        }
+        
+        button {
+            background-color: red;
+            width: 120px;
+            height: 40px;
+            color: white;
+            border-radius: 5px;
+            border: none;
+            font-weight: bold;
+        }
+        
+        input {
+            background-color: rgb(32, 32, 32, 0.4);
+            /* here 4th value is called alpha (which shows transparency) */
+            border: 1px solid white;
+            font-size: medium;
+            width: 280px;
+            height: 18px;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        
+        img {
+            height: 35px;
+            margin-left: 25px;
+            margin-top: 20px;
+        }
+        
+        .button {
+            width: 60px;
+            height: 25px;
+            border-radius: 2px;
+            right: 150px;
+            margin-right: 50px;
+        }
+        
+        .image {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+    <!-- Using postion(top/bottom) -->
+</head>
+
+<body>
+    <div class="container">
+
+
+        <div class="image">
+            <img src="/netflix.svg" alt="">
+
+            <button class="button">Sign In</button>
+        </div>
+        <h1> Unlimited movies, TV shows, and more</h1>
+
+        <p>Starts at USD 2.99. Cancel anytime.</p>
+
+        <p class="hello">Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <div class="email-container">
+
+            <input type="email" placeholder="Email Address">
+
+            <button>Get Started ></button>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
+
+</html>

@@ -1,0 +1,478 @@
+<!-- Example 2 -->
+
+
+<!-- Simple way -->
+<!-- Instead of moving h1, p from position(top/bottom) we can also use height.   (keeping h1 /p in same div class and giving height to that)   it will keep in center according to the given height-->
+
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>netflix clone</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            color: white;
+        }
+        
+        .main-container {
+            background-color: rgb(14, 13, 13);
+            padding: 25px;
+        }
+        
+        .bg {
+            background-image: url("/bgimage.webp");
+            /* background-color: aqua; */
+            height: 100vh;
+            padding: 20px;
+            position: relative;
+            margin: 10px;
+            border-radius: 5px;
+        }
+        
+        .bg button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 80%;
+        }
+        
+        .text {
+            width: 60%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            line-height: 50px;
+        }
+        
+        h3 {
+            font-size: 22px;
+        }
+        
+        form input {
+            padding: 20px;
+            border-radius: 5px;
+            border: 2px solid black;
+            color: black;
+            font-size: 22px;
+            width: 90%;
+            background-color: rgb(253, 253, 253, 0.4);
+        }
+        
+        form {
+            width: min(600px, 90%);
+            display: flex;
+            gap: 5px;
+            margin-top: 10px;
+            height: 50px;
+        }
+        
+        .form button {
+            background-color: red;
+            font-size: 22px;
+            width: 60%;
+            border-radius: 5px;
+        }
+        
+        .black {
+            height: 100vh;
+            background-color: black;
+            position: absolute;
+            inset: 0;
+            opacity: 0.3;
+            height: 100%;
+        }
+        /* To enable selection(after opacity) */
+        
+        nav,
+        .content,
+        .form {
+            position: relative;
+            z-index: 10;
+        }
+        
+        input::placeholder {
+            color: black;
+        }
+        
+        .card {
+            display: flex;
+            gap: 6px;
+            overflow: auto;
+            margin: 10px;
+        }
+        /* To hide scrollbar line */
+        
+        body::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .card::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .card-item {
+            position: relative;
+        }
+        
+        .card-item img {
+            width: 150px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        .number {
+            font-size: 4rem;
+            font-weight: bold;
+            position: absolute;
+            bottom: 1px;
+            left: -10px;
+            color: white;
+            -webkit-text-stroke: 2px rgb(56, 31, 31);
+            padding: 10px;
+        }
+        /* or 3rd part */
+        
+        h2 {
+            margin-bottom: 15px;
+            margin: 10px;
+        }
+        
+        .third-part {
+            display: grid;
+            gap: 10px;
+            grid-template-columns: repeat(2, 5fr);
+            margin: 10px;
+        }
+        
+        .box {
+            width: 90%;
+            height: 150px;
+            background-color: rgba(193, 151, 193, 0.149);
+            border-radius: 15px;
+            padding: 10px;
+        }
+        
+        p {
+            margin-top: 20px;
+            font-size: small;
+        }
+        
+        .box1 {
+            height: 30px;
+            background-color: rgba(171, 168, 171, 0.149);
+            border-radius: 5px;
+            padding: 20px;
+            gap: 5px;
+            margin-bottom: 15px;
+            margin: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .box1:hover {
+            background-color: rgb(184, 180, 180);
+        }
+        
+        h5 {
+            font-size: larger;
+        }
+        
+        .fourth-part {
+            width: 90%;
+        }
+        
+        .fifth-part {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 55px;
+            flex-direction: column;
+        }
+        
+        .button {
+            background-color: red;
+            font-size: 22px;
+            width: 60%;
+            border-radius: 5px;
+            border: none;
+        }
+        
+        .sixth-part {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            justify-items: center;
+            margin-top: 25px;
+        }
+        /*For tablets(800px)  */
+        
+        @media (max-width:800px) {
+            .sixth-part {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        /* For mobile(500px) */
+        
+        @media (max-width:500px) {
+            .sixth-part {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+            .third-part {
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media(max-width:500px) {
+            form {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+        
+        h6 {
+            margin-top: 65px;
+            margin: 10px;
+            font-size: medium;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-container">
+        <section class="bg">
+            <div class="black"></div>
+            <nav>
+                <img src="/netflix.svg" alt="" height="40" />
+
+                <button>Sign In</button>
+            </nav>
+
+            <div class="content">
+                <div class="text">
+                    <h1>Unlimited movies, TV shows, and more</h1>
+                    <h3>Starts at USD 2.99. Cancel anytime.</h3>
+
+                    <p>
+                        Ready to watch? Enter your email to create or restart your membership.
+                    </p>
+                </div>
+
+                <form class="form">
+                    <input type="text" placeholder="Email Address">
+                    <button>Get Started</button>
+                </form>
+            </div>
+        </section>
+
+
+
+        <div class="card">
+
+            <div class="card-item">
+                <img src="/Card-image.webp" alt="">
+                <div class="number">1</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTBDL1FyMnzLSXwdZA01QMSgAPHG67ZEKCG33pD03ryJG17Cl0ohsjFedcrYgcfvaCbQ6probvrRK6E-oZw2GQuqIijLQY71O6w.webp?r=13e" alt="">
+                <div class="number">2</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT68pB1xlj4RpoxnAKozLR7w61nYB8xWMUAlz6-MFJuHFaK-doIvFM_jylMhlbUEPO8hyDnP32h52cISDMdQdvC774XvuyHr9Ul-pPMrIe_lyH9IgijC-RnMPHN11a8X5o7Q.webp?r=72f" alt="">
+                <div class="number">3</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBZMHJoBBdXOJNnb2TTi69QoMQxhbK56lR1eO4_IHSwuBXJMqjVoEOfxf7366CVQIdSGYm0K2zTf2MybdfemKS2G2sMsPGA0qU.webp?r=71d" alt="">
+                <div class="number">4</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSViMf6r1NNZKoX9nUhBbAh6G9vQVBW4tVQBOin3-01lfKt37FijcZEkI8fwctte9awwY41IbbqBFGKoumwWIYuOztOmXuatBiZBl7PMGC6dphHu6fcGMk4IosHLsDPX0yRY.webp?r=ed6" alt="">
+                <div class="number">5</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUnpGasrWhdMEc1JAm2QLZ8NloowKiJRPe9lBoLUydeJE_QVyEP-FVkkwIEGCg19A80LZo6nREuunMtz6O8Kx5GJFD0gO1_Lj9c.webp?r=f6e" alt="">
+                <div class="number">6</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTudHouyPiqNjfO7CnkqJg9UNg_g6b-AlfE5dnGkxqB-InprH9wX_blHdWI2mBo9IqmAEV3RTUEL1UEvhW6DXKbqSzeZfaJiQB0.webp?r=961" alt="">
+                <div class="number">7</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTFoVAZo5OnrmMgoGIiPlr3lkqe1GRvEbeP7tGtiZx-TVJnOoiTZACpgp8j59PrzCQx0oWj1KM_oYAhN0AclAqSWKSafb4rp7wWfWfZ9j1qeWgbiiIBMPJkOAbzHFdKi_rWG.webp?r=e46" alt="">
+                <div class="number">8</div>
+            </div>
+
+            <div class="card-item">
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-I_uAbkI6Pr7asti2dz8AgdpectoUhjFnIzUEDT8G4NVJjHxhuPecqjwQpUTg0n2nc1nkXPH97hWAfrqYx91FurCvrazYiWPLlPj5fvjbE-Kv6NZxhAh3m1yGXsMnxPxGI.webp?r=571" alt="">
+                <div class="number">9</div>
+            </div>
+
+            <div class="card-item">
+
+                <img src="https://occ-0-4111-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ3vfFkuqNY4YDZc3-02aaKVSR3ZDoLIGxHAids3agy8bDJkp8siPnZDdvkMp229aD4QcIxrCtHtnlvdW36aj8LxZa2aWcK4I-A.webp?r=0c9" alt="">
+                <div class="number">10</div>
+            </div>
+        </div>
+
+        <h2>More Reasons to Join</h2>
+
+        <div class="third-part">
+            <div class="box">
+                <h4>Enjoy on your TV</h4>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </div>
+            <div class="box">
+
+                <h4>Download your shows to watch offline</h4>
+                <p>Save your favorites easily and always have something to watch.</p>
+            </div>
+            <div class="box">
+                <h4>Watch everywhere</h4>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div class="box">
+
+                <h4>Create profiles for kids</h4>
+                <p>Send kids on adventures with their favorite characters in a space made just for them — free with your membership.</p>
+            </div>
+        </div>
+
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="fourth-part">
+
+            <div class="box1">
+                <h5>What is Netflix?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+            <div class="box1">
+                <h5>How much does Netflix cost?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+            <div class="box1">
+                <h5>Where can I watch?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+            <div class="box1">
+                <h5>How do I cancel?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+            <div class="box1">
+                <h5>What can I watch on Netflix?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+            <div class="box1">
+                <h5>Is Netflix good for kids?</h5>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+            </div>
+
+        </div>
+
+
+        <div class="fifth-part">
+            <p>
+                Ready to watch? Enter your email to create or restart your membership.
+            </p>
+            <form>
+                <input type="text" placeholder="Email Address">
+                <button class="button">Get Started</button>
+            </form>
+        </div>
+
+
+
+
+        <h6>
+            <a href="">Questions?Contact us</a>
+        </h6>
+        <div class="sixth-part">
+            <div class="first">
+                <p><a href="">FAQ</a></p>
+                <p><a href="">Media Center</a></p>
+                <p> <a href="">Ways to Watch</a>
+                </p>
+                <p> <a href="">Cookie Preferences</a>
+                </p>
+                <p> <a href="">Speed Test</a>
+                </p>
+            </div>
+
+            <div class="second">
+                <p> <a href="">Help Center</a>
+                </p>
+                <p> <a href="">Investor Relations</a>
+                </p>
+                <p> <a href="">Terms of Use</a>
+                </p>
+                <p> <a href="">Corporate Information</a>
+                </p>
+                <p><a href="">Legal Notices</a></p>
+            </div>
+
+            <div class="third">
+
+                <p> <a href="">Accounts</a>
+                </p>
+                <p> <a href="">Jobs</a>
+                </p>
+                <p> <a href="">Privacy</a>
+                </p>
+                <p> <a href="">Contact Us</a>
+                </p>
+                <p> <a href="">Only on Netflix</a>
+                </p>
+            </div>
+
+
+        </div>
+    </div>
+</body>
+
+</html>
+
+</div>
+</div>
+</body>
+
+</html>
