@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in CSS</title>
+
+    <style>
+        .box {
+            background-color: rgb(142, 71, 83);
+            height: 100px;
+            width: 100px;
+            animation-name: hello;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            border-radius: 50%;
+            /* Shortcut */
+            /* animation: hello 2s linear infinite alternate; */
+        }
+        
+        @keyframes hello {
+            /* Initial State(jun position ma xa tei) */
+            from {}
+            to {
+                transform: translateX(400px) rotate(360deg);
+                ;
+            }
+        }
+        /* Final destination(kaa samma jani) */
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+</body>
+
+</html>
