@@ -127,10 +127,11 @@ console.log(z.charAt(5))
 
 //String concatination
 
-//   + -> it denotes about concatination and addition.
+//+   -> it denotes about concatination and addition.
 //where concatination helps to join any two strings and addition helps to add any two values/numbers.
 //eg.:"1"+"1" = '11'
 // 3+"1"   = '31'
+//3+1=4
 
 //From here we can see, if the operation contains any string then the '+' performs the concatination otherwise addition.
 
